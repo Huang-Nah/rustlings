@@ -3,6 +3,7 @@ resolver = "2"
 exclude = [
   "tests/test_exercises",
   "dev",
+  "exercises",
 ]
 
 [workspace.package]

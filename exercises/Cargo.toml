@@ -1,0 +1,76 @@
+[package]
+name = "rustlings-exercises"
+version = "0.1.0"
+edition = "2021"
+
+# 空的 workspace 表，告诉 Cargo 这不是工作区的一部分
+[workspace]
+
+# Variables exercises
+[[bin]]
+name = "variables1"
+path = "01_variables/variables1.rs"
+
+[[bin]]
+name = "variables2"
+path = "01_variables/variables2.rs"
+
+[[bin]]
+name = "variables3"
+path = "01_variables/variables3.rs"
+
+# Functions exercises
+[[bin]]
+name = "functions1"
+path = "02_functions/functions1.rs"
+
+[[bin]]
+name = "functions2"
+path = "02_functions/functions2.rs"
+
+# If exercises
+[[bin]]
+name = "if1"
+path = "03_if/if1.rs"
+
+[[bin]]
+name = "if2"
+path = "03_if/if2.rs"
+
+[[bin]]
+name = "if3"
+path = "03_if/if3.rs"
+
+# Primitive types exercises
+[[bin]]
+name = "primitive_types1"
+path = "04_primitive_types/primitive_types1.rs"
+
+[[bin]]
+name = "primitive_types2"
+path = "04_primitive_types/primitive_types2.rs"
+
+[[bin]]
+name = "primitive_types3"
+path = "04_primitive_types/primitive_types3.rs"
+
+[[bin]]
+name = "primitive_types4"
+path = "04_primitive_types/primitive_types4.rs"
+
+[[bin]]
+name = "primitive_types5"
+path = "04_primitive_types/primitive_types5.rs"
+
+[[bin]]
+name = "primitive_types6"
+path = "04_primitive_types/primitive_types6.rs"
+
+# Vecs exercises
+[[bin]]
+name = "vecs1"
+path = "05_vecs/vecs1.rs"
+
+[[bin]]
+name = "vecs2"
+path = "05_vecs/vecs2.rs"
